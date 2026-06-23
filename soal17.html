@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fauzan</title>
+</head>
+<body>
+    <script>
+        let totalHarga = parseFloat(prompt("Masukkan total harga barang:"));
+        if (totalHarga > 200000){
+            alert("Selamat, kamu mendapatkan diskon 7,5%!");
+            console.log("Selamat, kamu mendapatkan diskon 7,5%!");
+        } else {
+            alert("Maaf, kamu tidak mendapatkan diskon.");
+            console.log("Maaf, kamu tidak mendapatkan diskon.");
+        }
+        let total = totalHarga - (totalHarga * 0.075);
+        alert("Total harga setelah diskon: " + total);
+        console.log("Total harga setelah diskon: " + total);
+
+    </script>
+</body>
+</html>

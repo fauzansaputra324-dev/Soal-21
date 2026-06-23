@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fauzan</title>
+</head>
+<body>
+    <script>
+        let x = parseFloat(prompt("Masukkan angka x:"));
+        let y = parseFloat(prompt("Masukkan angka y:"));
+        let z = parseFloat(prompt("Masukkan angka z:"));
+        if (x > y && x > z){
+            alert(x + " adalah angka terbesar");
+            console.log(x + " adalah angka terbesar");
+        } else if (y > x && y > z){
+            alert(y + " adalah angka terbesar");
+            console.log(y + " adalah angka terbesar");
+        } else if (z > x && z > y){
+            alert(z + " adalah angka terbesar");
+            console.log(z + " adalah angka terbesar");
+        }else if(x < y && x < z){
+            alert(x + " adalah angka terkecil");
+            console.log(x + " adalah angka terkecil");
+        } else if (y < x && y < z){
+            alert(y + " adalah angka terkecil");
+            console.log(y + " adalah angka terkecil");
+        } else if (z < x && z < y){
+            alert(z + " adalah angka terkecil");
+            console.log(z + " adalah angka terkecil");
+        }else {
+            alert("Tidak ada angka yang lebih besar dari yang lain");
+            console.log("Tidak ada angka yang lebih besar dari yang lain");
+        }
+    </script>
+</body>
+</html>
